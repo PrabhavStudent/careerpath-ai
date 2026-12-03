@@ -139,7 +139,6 @@ export const AuthProvider = ({ children }) => {
         isAuthenticated: !!token,
         loading,
         login,
-        loginAsDemo,
         register,
         logout
       }}
